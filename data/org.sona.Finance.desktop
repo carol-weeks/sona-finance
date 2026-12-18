@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Sona Finance
+Comment=Learn to manage money: pay bills, buy needs and wants, and save. For blind and sighted players.
+Exec=sona-finance
+Icon=org.sona.Finance
+Terminal=false
+Categories=Education;Game;
+Keywords=money;budget;finance;bills;saving;accessible;game;
